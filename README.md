@@ -1,9 +1,9 @@
 # drink-app-v2
 
-第 4 組
+第 3 組
 
 | 座號 | GitHub 帳號 |
 |------+-------------|
-|   09 | abc123      |
-|   08 | def456      |
+|   09 | b410493-boop      |
+|   08 | dreammmmmmmmmmmm      |
 
